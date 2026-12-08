@@ -17,13 +17,11 @@ Projektin nimi ICACO ja kaikki siihen osallistuneet tekijät ovat Patrick Omanda
 - [Lisenssi](#lisenssi)  
 
 ## Tietoa sovelluksesta  
-Icaco on sovellus joka keskittyy Japanissa asuville vanhuksille. Ohjelma mahdollistaa avun saamisen mahdollisimman helposti sekä nopeasti. 
+Icaco on sovellus joka keskittyy Japanissa asuville vanhuksille. Ohjelma mahdollistaa avun saamisen mahdollisimman helposti sekä nopeasti. Yksin asuvat ikääntyneet saavat välittömästi yhteyden omaisiin, hoitajiin tai hätäkeskukseen. Ohjelma mahdollistaa myös yhteyksen toisiin käyttäjiin, mm. tapahtumiin.
 
 ## Kuvakaappaukset  
-Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksesta  
-`![Kirjoitus](https://unsplash.com/photos/VBPzRgd7gfc)`
+<img width="1040" height="1092" alt="image" src="https://github.com/user-attachments/assets/6ceb0e8c-1f8d-4266-813c-2a7326b1e1fb" />
 
-Kuva: [Kelly Sikkema](https://unsplash.com/@kellysikkema)
 
 ## Teknologiat  
 Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.  
@@ -40,7 +38,4 @@ Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse my
 - [John Doe](johndoe.com)  
 - [Beginners guide to BEM](link-goes-here.com)
 
-## Lisenssi  
-Valitse projektiisi sopiva lisenssi tämän [ohjeen](https://docs.github.com/en/communities/setting-up-your-project-for-healthy-contributions/adding-a-license-to-a-repository) avulla.
 
-Esimerkki: MIT-lisenssi © [tekijä](author.com)
