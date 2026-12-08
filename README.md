@@ -26,18 +26,14 @@ Icaco on sovellus joka keskittyy Japanissa asuville vanhuksille. Ohjelma mahdoll
 
 
 ## Teknologiat  
-Kuvaile, mitä teknologioita käytettiin ja mikä rooli niillä oli projektissa.  
-Käytin seuraavia teknologioita: `html`, `css`, ...
+Käytettiin VS Code ohjelmointi ohjelmaa sekä app.diagrams.net sivustoa luodakseen vuokaavion.
 
 ## Suunnittelu
-Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. Lisää tähän vuokaavio sovelluksen toiminnasta.
+Kuvaile, miten lähestyit ongelmaa tai sovelluksen suunnittelua. 
 
 ## Tila  
-[Projektin nimi] on vielä työn alla. `Versio 2` julkaistaan pian.
+ICACO on vielä työn alla. `Versio 4` julkaistaan pian.
 
-## Lähteet ja tekijät  
-Lista osallistujista ja lähteistä, joita käytit projektin aikana. Mainitse myös, jos käytit ChatGPT:tä tai muita tekoälytyökaluja ja miten ne auttoivat sinua.
-- [John Doe](johndoe.com)  
-- [Beginners guide to BEM](link-goes-here.com)
+
 
 
