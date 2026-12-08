@@ -11,7 +11,8 @@ Projektin nimi ICACO ja kaikki siihen osallistuneet tekijät ovat Patrick Omanda
 - [Kuvakaappaukset](#kuvakaappaukset)  
 - [Teknologiat](#teknologiat) 
 - [Suunnitelma](#suunnittelu)  
-- [Tila](#tila)  
+- [Tila](#tila)
+- [Käynnistysohje](#käynnistysohje)
 
 ## Tietoa sovelluksesta  
 Icaco on sovellus joka keskittyy Japanissa asuville vanhuksille. Ohjelma mahdollistaa avun saamisen mahdollisimman helposti sekä nopeasti. Yksin asuvat ikääntyneet saavat välittömästi yhteyden omaisiin, hoitajiin tai hätäkeskukseen. Ohjelma mahdollistaa myös yhteyksen toisiin käyttäjiin, mm. tapahtumiin.
@@ -29,6 +30,15 @@ Pohdimme Lütfin kanssa toisen kurssin suunnitteluvaiheessa, miten teknologia vo
 ## Tila  
 ICACO on vielä työn alla. `Versio 4` julkaistaan pian.
 
+## Käynnistysohje
 
+1. Lataa tai kloonaa projekti omalle koneelle.
+2. Avaa projekti Visual Studio Codessa.
+3. Avaa terminaali valitsemalla ylävalikosta **Terminal** → **New Terminal**.
+4. Käynnistä ohjelma kirjoittamalla terminaaliin:
 
+Windows:
+python ICACO.py
 
+MAC/Linux:
+python3 ICACO.py
