@@ -17,7 +17,7 @@ Projektin nimi ICACO ja kaikki siihen osallistuneet tekijät ovat Patrick Omanda
 - [Lisenssi](#lisenssi)  
 
 ## Tietoa sovelluksesta  
-[Projektin nimi] on sovellus, joka...
+Icaco on sovellus joka keskittyy Japanissa asuville vanhuksille. Ohjelma mahdollistaa avun saamisen mahdollisimman helposti sekä nopeasti. 
 
 ## Kuvakaappaukset  
 Lisää tähän vähintään yksi kuvakaappaus toimivasta sovelluksesta  
