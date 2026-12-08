@@ -12,6 +12,7 @@ Projektin nimi ICACO ja kaikki siihen osallistuneet tekijät ovat Patrick Omanda
 - [Teknologiat](#teknologiat) 
 - [Suunnitelma](#suunnittelu)  
 - [Tila](#tila)
+- [Demo Linkki](#demo)
 - [Käynnistysohje](#käynnistysohje)
 
 ## Tietoa sovelluksesta  
@@ -29,6 +30,10 @@ Pohdimme Lütfin kanssa toisen kurssin suunnitteluvaiheessa, miten teknologia vo
 
 ## Tila  
 ICACO on vielä työn alla. `Versio 4` julkaistaan pian.
+
+## Demo
+[Demo sovelluksesta]
+(https://laureauas-my.sharepoint.com/:v:/r/personal/pao00016_laurea_fi/Documents/Tallenteet/Puhelu%20henkil%C3%B6n%20L%C3%BCtfican%20Alkan%20kanssa-20261208_204454-Kokouksen%20tallenne.mp4?d=webd4a42ad7e64a778dc1dc13e705eb46&csf=1&web=1&e=HRe1ZI&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 ## Käynnistysohje
 
