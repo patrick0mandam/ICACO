@@ -4,11 +4,6 @@ Avunpyyntöjärjestelmä
 # Projektin nimi  
 Projektin nimi ja kaikki siihen osallistuneet tekijät
 
-## Demo-linkki:  
-Pääset sivustolleni osoitteessa [google.com](https://google.com)
-
-## Työmäärän jakautuminen  
-Miten työ jaettiin? Kuka teki mitä?
 
 ## Sisällysluettelo:
 
