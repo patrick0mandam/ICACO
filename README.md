@@ -2,7 +2,7 @@
 Avunpyyntöjärjestelmä
 
 # Projektin nimi  
-Projektin nimi ja kaikki siihen osallistuneet tekijät
+Projektin nimi ICACO ja kaikki siihen osallistuneet tekijät ovat Patrick Omandam ja Lütfi Can Alkan
 
 
 ## Sisällysluettelo:
