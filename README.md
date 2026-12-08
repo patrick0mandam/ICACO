@@ -18,7 +18,7 @@ Icaco on sovellus joka keskittyy Japanissa asuville vanhuksille. Ohjelma mahdoll
 
 ## Kuvakaappaukset  
 <img width="520" height="546" alt="image" src="https://github.com/user-attachments/assets/6ceb0e8c-1f8d-4266-813c-2a7326b1e1fb" />
-<img width="520" height="488" alt="image" src="https://github.com/user-attachments/assets/55b82bfc-a561-4ddb-8340-337c2fecda2d" />
+<img width="580" height="488" alt="image" src="https://github.com/user-attachments/assets/55b82bfc-a561-4ddb-8340-337c2fecda2d" />
 
 ## Teknologiat  
 Käytettiin VS Code ohjelmointi ohjelmaa sekä app.diagrams.net sivustoa luodakseen vuokaavion. Käytettiin tekoälyn (ChatGPT) avustusta suunnitteluvaiheessa lisätietojen hankkimiseen.
